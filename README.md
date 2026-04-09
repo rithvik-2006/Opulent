@@ -1,23 +1,115 @@
-# Restaurant Landing Page
-### [Live Site](https://gericht-restaurant.com/)
+# 🍷 Opulent — Luxury Restaurant Experience
 
-![Restaurant Landing Page](https://i.ibb.co/5jxBKpw/image.png)
+![Opulent Landing Page](./src/assets/landing-page.png)
 
-### [🌟 Become a top 1% Next.js 13 developer in only one course](https://jsmastery.pro/next13)
-### [🚀 Land your dream programming job in 6 months](https://jsmastery.pro/masterclass)
+## 🌐 Live Preview
 
-## Stay up to date with new projects
-New major projects coming soon, subscribe to the mailing list to stay up to date https://resource.jsmasterypro.com/newsletter
+Experience Opulent here:
+👉 https://gericht-restaurant.com/
 
-## Introduction
-This is a code repository for the corresponding video tutorial. In this video, we're going to build a Modern UI/UX Restaurant Landing Page Website
+---
 
-You might be wondering, what are the prerequisites for building such an amazing website? Don't worry, this course is completely beginner-friendly! We're going to start easy and them move to more complex topics. Every step of the way will be explained. Alongside building the website, you'll learn:
+## ✨ About Opulent
 
-- React Functional components and their reusability
-- React file and folder structure
-- Fundamental CSS properties to master flex & grid
-- Fundamentals of the CSS BEM Model
-- From soft and pleasant animations to complex gradients
-- Perfectly placed media queries for satisfactory responsiveness covering almost devices
-- And at the end you'll learn how to deploy your websites to extremely fast servers and give them a custom domain name.
+**Opulent** is a modern, elegant restaurant landing page designed to reflect the essence of fine dining — where luxury meets simplicity.
+
+Crafted with a minimal yet rich aesthetic, this project focuses on delivering a premium user experience through refined typography, smooth interactions, and visually immersive sections.
+
+Inspired by high-end dining culture and French culinary elegance, Opulent is more than a website — it’s a digital experience.
+
+---
+
+## 🎯 Features
+
+* 🖤 Minimalistic yet luxurious UI design
+* 🍷 French-inspired typography and content
+* ✨ Smooth animations and micro-interactions
+* 📱 Fully responsive across all devices
+* 🎨 Consistent design system (colors, spacing, hierarchy)
+* 🧩 Reusable React components
+* ⚡ Clean and scalable project structure
+
+---
+
+## 🛠️ Tech Stack
+
+* **React.js** — Component-based architecture
+* **CSS3** — Flexbox, Grid, BEM methodology
+* **React Icons** — Elegant iconography
+
+---
+
+## 🎨 Design Philosophy
+
+Opulent follows a simple principle:
+
+> “Luxury is not complexity — it is refined simplicity.”
+
+Every section is designed to:
+
+* Highlight content without clutter
+* Use spacing as a design element
+* Maintain a calm, premium visual flow
+
+---
+
+## 🚀 Getting Started
+
+Clone the project:
+
+```bash
+git clone https://github.com/your-username/opulent.git
+cd opulent
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Run the development server:
+
+```bash
+npm start
+```
+
+---
+
+## 📸 Preview Sections
+
+* Hero (Luxury introduction)
+* About Opulent (Brand story)
+* Chef’s Philosophy
+* Menu Highlights
+* Awards & Recognition
+* Gallery (Visual storytelling)
+* Newsletter
+* Contact & Reservation
+
+---
+
+## 💡 Future Improvements
+
+* 🛎️ Reservation system integration
+* 🗺️ Interactive map & location services
+* 🌙 Dark/Light theme toggle
+* ⚡ Performance optimizations
+
+---
+
+## 🤝 Contributing
+
+Feel free to fork this project and enhance it further. Contributions are always welcome!
+
+---
+
+## 📄 License
+
+This project is open-source and available under the MIT License.
+
+---
+
+## 🧠 Author
+
+Built with passion by **Rithvik** 🚀
