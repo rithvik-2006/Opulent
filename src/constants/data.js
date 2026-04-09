@@ -59,24 +59,23 @@ const cocktails = [
 const awards = [
   {
     imgUrl: images.award02,
-    title: 'Bib Gourmond',
-    subtitle: 'Lorem ipsum dolor sit amet, consectetur.',
+    title: 'Bib Gourmand',
+    subtitle: 'Recognized for exceptional cuisine at remarkable value.',
   },
   {
     imgUrl: images.award01,
-    title: 'Rising Star',
-    subtitle: 'Lorem ipsum dolor sit amet, consectetur.',
+    title: 'Rising Culinary Star',
+    subtitle: 'Celebrating innovation and excellence in modern gastronomy.',
   },
   {
     imgUrl: images.award05,
-    title: 'AA Hospitality',
-    subtitle: 'Lorem ipsum dolor sit amet, consectetur.',
+    title: 'AA Rosette Award',
+    subtitle: 'Honoring culinary precision, creativity, and consistency.',
   },
   {
     imgUrl: images.award03,
-    title: 'Outstanding Chef',
-    subtitle: 'Lorem ipsum dolor sit amet, consectetur.',
+    title: 'Chef of the Year',
+    subtitle: 'Awarded for outstanding leadership and refined craftsmanship.',
   },
 ];
-
 export default { wines, cocktails, awards };

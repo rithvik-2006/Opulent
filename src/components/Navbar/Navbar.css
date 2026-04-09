@@ -27,13 +27,53 @@
     list-style: none;
 }
 
-.app__navbar-links li {
+/* .app__navbar-links li {
     margin: 0 1rem;
     cursor: pointer;
 }
 
 .app__navbar-links li:hover {
-    color: var(--color-grey);
+    color: gold;
+} */
+/* Base styles for the list item */
+.app__navbar-links li {
+    position: relative;
+    /* Essential for positioning the ::after */
+    display: inline-block;
+    /* Ensures the width matches the text */
+    margin: 0 15px;
+    /* Optional: adds spacing between links */
+    font-weight: bold;
+    /* Optional: styling */
+    cursor: pointer;
+    /* Optional: UX cue */
+    padding-bottom: 4px;
+    /* Space for the underline to sit */
+}
+
+/* The Underline Logic (Pseudo-element) */
+.app__navbar-links li::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    /* Align to bottom of the link */
+    left: 50%;
+    transform: translateX(-50%);
+    /* Start exactly at the center */
+    width: 0;
+    /* Initial state: hidden */
+    height: 2px;
+    /* Thickness of the line */
+    background-color: gold;
+    /* The 'Gold' color you requested */
+    transition: width 0.4s ease-out;
+    /* Smooth growth animation */
+}
+
+/* The Hover Action */
+.app__navbar-links li:hover::after {
+    width: 100%;
+    /* Grow to full width */
 }
 
 .app__navbar-login {
